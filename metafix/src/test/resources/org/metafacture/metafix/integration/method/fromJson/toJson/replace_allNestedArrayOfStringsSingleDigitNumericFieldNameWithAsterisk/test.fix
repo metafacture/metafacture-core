@@ -1,0 +1,2 @@
+replace_all("tes?.0.*",".*","TEST")
+replace_all("689??.0.*",".*","TEST")

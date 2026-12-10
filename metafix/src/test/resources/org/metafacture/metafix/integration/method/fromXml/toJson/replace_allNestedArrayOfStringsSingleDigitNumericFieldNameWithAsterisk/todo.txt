@@ -1,0 +1,4 @@
+See #768
+
+It seems that this problem does not exist for elements with textual top field names json transformations.
+See: /method/fromJson/toJson/replace_allNestedArrayOfStringsSingleDigitNumericFieldNameWithAsterisk
