@@ -1,0 +1,10 @@
+copy_field("attributes.creator[]","creator[]")
+
+# Copy of field
+trim("creator[].*.name")
+
+# Copied field
+trim("attributes.creator[].*.name")
+
+# Not Copied field
+trim("attributes.creator2[].*.name")
