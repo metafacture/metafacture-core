@@ -1,0 +1,3 @@
+copy_field("number", "identifier[].$append.id")
+copy_field("number", "identifier[].$append.id")
+replace_all("identifier[].*.id","2","?")
