@@ -1,0 +1,60 @@
+{
+  "test" : [ "value", "more_value" ],
+  "key" : "more_value"
+}
+{
+  "attributes" : {
+    "creator" : [ {
+      "name" : "Johanna Heitzer",
+      "type" : "Person",
+      "honorificPrefix" : "Prof."
+    }, {
+      "name" : "Fani Lauermann",
+      "type" : "Person",
+      "honorificPrefix" : "Prof.",
+      "url" : "https://orcid.org/0000-0002-2051-1006"
+    } ],
+    "creator2" : [ {
+      "name" : "Johanna Heitzer",
+      "type" : "Person",
+      "honorificPrefix" : "Prof."
+    }, {
+      "name" : "Fani Lauermann",
+      "type" : "Person",
+      "honorificPrefix" : "Prof.",
+      "url" : "https://orcid.org/0000-0002-2051-1006"
+    } ]
+  },
+  "creator" : [ {
+    "name" : "Johanna Heitzer",
+    "type" : "Person",
+    "honorificPrefix" : "Prof."
+  }, {
+    "name" : "Fani Lauermann",
+    "type" : "Person",
+    "honorificPrefix" : "Prof.",
+    "url" : "https://orcid.org/0000-0002-2051-1006"
+  } ]
+}
+{
+  "attributes" : {
+    "creator" : [ {
+      "name" : "Ferdinand Stebner",
+      "type" : "Person",
+      "honorificPrefix" : "Prof.",
+      "url" : "https://orcid.org/0000-0001-9187-1722"
+    } ],
+    "creator2" : [ {
+      "name" : "Ferdinand Stebner",
+      "type" : "Person",
+      "honorificPrefix" : "Prof.",
+      "url" : "https://orcid.org/0000-0001-9187-1722"
+    } ]
+  },
+  "creator" : [ {
+    "name" : "Ferdinand Stebner",
+    "type" : "Person",
+    "honorificPrefix" : "Prof.",
+    "url" : "https://orcid.org/0000-0001-9187-1722"
+  } ]
+}
