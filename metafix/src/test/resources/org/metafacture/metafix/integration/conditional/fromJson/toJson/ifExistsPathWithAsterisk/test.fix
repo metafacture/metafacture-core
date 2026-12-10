@@ -1,0 +1,9 @@
+do list(path: "results[]", "var": "datensatz")
+  if exists("datensatz.availability.full[].*.items[].*.identifier")
+    add_field("test[].$append", "items")
+  else
+    add_field("test[].$append", "no items")
+  end
+end
+
+retain("test[]")

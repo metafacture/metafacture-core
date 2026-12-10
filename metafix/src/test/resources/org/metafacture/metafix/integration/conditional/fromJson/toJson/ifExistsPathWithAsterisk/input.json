@@ -1,0 +1,44 @@
+{
+  "results": [
+    {
+      "availability": {
+        "full": [
+          {}
+        ]
+      }
+    },
+    {
+      "availability": {
+        "full": [
+          {
+            "items": [
+              {
+                "identifier": "https://www.ub.tu-dortmund.de/katalog/exemplar/991002400899706445#23206015030006445"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "availability": {
+        "full": [
+          {}
+        ]
+      }
+    },
+    {
+      "availability": {
+        "full": [
+          {
+            "items": [
+              {
+                "identifier": "https://www.ub.tu-dortmund.de/katalog/exemplar/991012808019706445#23204536620006445"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
