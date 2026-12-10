@@ -1,0 +1,5 @@
+do list(path:"animals[]","var":"ANIMAL")
+  copy_field("ANIMAL","testAnimal[].$append.name")
+  copy_field("ANIMAL","testAnimal[].$last.type")
+  lookup("testAnimal[].$last.type", "./mapfile.tsv", "sep_char":"\t", delete:"true")
+end
