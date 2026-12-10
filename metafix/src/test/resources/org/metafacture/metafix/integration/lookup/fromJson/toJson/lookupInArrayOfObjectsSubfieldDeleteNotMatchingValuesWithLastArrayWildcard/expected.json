@@ -1,0 +1,50 @@
+{
+  "animals" : [ "dog", "parrot", "shark" ],
+  "testAnimal" : [ {
+    "name" : "dog",
+    "type" : "mammal"
+  }, {
+    "name" : "parrot",
+    "type" : "bird"
+  }, {
+    "name" : "shark",
+    "type" : "fish"
+  } ]
+}
+{
+  "animals" : [ "human", "parrot", "shark" ],
+  "testAnimal" : [ {
+    "name" : "human"
+  }, {
+    "name" : "parrot",
+    "type" : "bird"
+  }, {
+    "name" : "shark",
+    "type" : "fish"
+  } ]
+}
+{
+  "animals" : [ "dog" ],
+  "testAnimal" : [ {
+    "name" : "dog",
+    "type" : "mammal"
+  } ]
+}
+{
+  "animals" : [ "dog", "human", "shark" ],
+  "testAnimal" : [ {
+    "name" : "dog",
+    "type" : "mammal"
+  }, {
+    "name" : "human"
+  }, {
+    "name" : "shark",
+    "type" : "fish"
+  } ]
+}
+{
+  "animals" : [ "human" ],
+  "testAnimal" : [ {
+    "name" : "human"
+  } ]
+}
